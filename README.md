@@ -40,7 +40,7 @@ I love electronics — I build real, working projects with microcontrollers, sen
 | [**Esp8266-wifi-ftp-**](https://github.com/ROVIXANE/Esp8266-wifi-ftp-) | Wi-Fi FTP for ESP8266 | C++ |
 | [**rovixane-forge**](https://github.com/ROVIXANE/rovixane-forge) | My latest build — in progress | TypeScript |
 
-👉 Live portfolio: https://rmd734412-web.github.io/imran-rafi/
+👉 Live portfolio: https://rovixane.github.io/imran-rafi/
 
 ---
 
@@ -54,7 +54,7 @@ I love electronics — I build real, working projects with microcontrollers, sen
 ## 🤝 Connect with Me
 
 - 📧 Email: [rmd734412@gmail.com](mailto:rmd734412@gmail.com)
-- 🌐 Portfolio: [rmd734412-web.github.io/imran-rafi](https://rmd734412-web.github.io/imran-rafi/)
+- 🌐 Portfolio: [rovixane.github.io/imran-rafi](https://rovixane.github.io/imran-rafi/)
 - 📘 Facebook: [facebook.com/share/1GBQdCqDeM](https://www.facebook.com/share/1GBQdCqDeM/)
 - 💻 GitHub: [@ROVIXANE](https://github.com/ROVIXANE)
 
