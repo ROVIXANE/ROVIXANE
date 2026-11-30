@@ -56,6 +56,7 @@ I love electronics — I build real, working projects with microcontrollers, sen
 - 📧 Email: [rmd734412@gmail.com](mailto:rmd734412@gmail.com)
 - 🌐 Portfolio: [rovixane.github.io/imran-rafi](https://rovixane.github.io/imran-rafi/)
 - 📘 Facebook: [facebook.com/share/1GBQdCqDeM](https://www.facebook.com/share/1GBQdCqDeM/)
+- 📸 Instagram: [@its_ihr](https://www.instagram.com/its_ihr/)
 - 💻 GitHub: [@ROVIXANE](https://github.com/ROVIXANE)
 
 ---
